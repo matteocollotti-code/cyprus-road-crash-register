@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Press-reported road traffic collisions in the Republic of Cyprus, 2016-2026: 8,210 articles on 3,075 crashes.">
+<meta name="description" content="Press-reported road traffic collisions in the Republic of Cyprus, 2016-2026: 9,650 articles on 3,455 crashes.">
 <style>[hidden]{display:none!important}body{margin:0}</style>
 </head>
 <body>
@@ -225,7 +225,7 @@ td.link a:hover{text-decoration-color:var(--accent)}
         <li>Each row is one article. When several outlets report the same crash, the earliest listed article stands as the record and every later one carries * in Duplicate Flag. Tick “Hide duplicates” to count crashes rather than articles.</li>
         <li>Day, Month and Year are the date of the crash when the article gives or implies it (“on Saturday night”), otherwise the publication date.</li>
         <li>Severity is Fatal when a person died at the scene or later of crash injuries, and every article about that crash carries the same severity. When a post-mortem found the only death was from a medical cause, such as a heart attack at the wheel, the crash is Non-Fatal and the outcome says so.</li>
-        <li>A block of 41 Cyprus Times posts carries a broken publication date (all stamped 2 June 2016), so those articles are left out.</li>
+        <li>Rows come from the December 2026 release of a media crash study covering eight European areas: articles were screened and coded by language models following a written codebook, and possible duplicate crashes were reviewed in two passes. Involved Users lists standard road-user categories with counts (Car x2; Pedestrian x1), and City / Location gives the town or district and, when reported, the street.</li><li>Non-Fatal covers every crash with no reported death, including reports that do not say whether anyone was hurt. Crashes whose place is too vague to tell whether they happened in the Republic’s government-controlled areas are left out.</li>
         <li>Only press reports are used. Police and government statistics portals are left out, and so are crashes in the north of the island outside the Republic’s effective control.</li>
         <li>Facebook pages of Cyprus outlets cannot be read reliably without signing in, so the register cites the outlets’ own articles, which their Facebook posts link to.</li>
         <li>Exports follow the filters and order you have set. Excel files keep the links clickable.</li>
@@ -336,7 +336,7 @@ function renderTable(){
   var start=(S.page-1)*PAGE_SIZE,slice=list.slice(start,start+PAGE_SIZE);
   $("count").textContent=fmtInt(list.length)+(list.length===1?" row":" rows")+(list.length!==ALL.length?" of "+fmtInt(ALL.length):"");
   if(!ALL.length){
-    tb.innerHTML='<tr class="empty"><td colspan="11"><b>'+(CONN==="error"?"The register could not be loaded.":"Loading the register…")+'</b>'+(CONN==="error"?"Reload the page to try again.":"About 8,000 rows are on their way; this takes a moment on slow connections.")+'</td></tr>';
+    tb.innerHTML='<tr class="empty"><td colspan="11"><b>'+(CONN==="error"?"The register could not be loaded.":"Loading the register…")+'</b>'+(CONN==="error"?"Reload the page to try again.":"About 10,000 rows are on their way; this takes a moment on slow connections.")+'</td></tr>';
   }else if(!list.length){
     tb.innerHTML='<tr class="empty"><td colspan="11"><b>No rows match these filters.</b>Clear the search or press Reset to see the whole register.</td></tr>';
   }else{
